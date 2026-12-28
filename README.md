@@ -1,10 +1,16 @@
 ![Daksh Walia, AI/ML Engineering student](assets/hero.png)
 
-## Hi, I’m Daksh 👋
+![I turn messy data into answers. I break software before users do. Next stop: AI/ML Engineer. Open to data internships!](assets/typing.gif)
 
-I’m a B.Tech AI & ML student at CGC, Mohali (class of 2029). I like taking messy data, cleaning it up and finding what it says. I’m looking for data analyst and data science internships, on the way to AI/ML engineering.
+### 👾 Player profile
+| | |
+|---|---|
+| 🎓 **Class** | B.Tech AI & ML, CGC Mohali (2029) |
+| ⚔️ **Main quest** | Data Analyst → Data Scientist → AI/ML Engineer |
+| 🐞 **Side quest** | Freelance software testing |
+| 🟢 **Status** | Open to data analyst and data science internships |
 
-## Featured project
+## 🚀 Boss level project
 
 ### [SatyaNET](https://github.com/DakshWalia17/SatyaNet)
 An AI forensics platform for checking suspected deepfakes and keeping digital evidence tamper-evident.
@@ -12,7 +18,7 @@ An AI forensics platform for checking suspected deepfakes and keeping digital ev
 - Stores evidence on IPFS through Pinata
 - Web dashboard, Chrome extension and Telegram bot on a FastAPI backend
 
-## Toolbox
+## 🎒 Inventory
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
@@ -23,10 +29,10 @@ An AI forensics platform for checking suspected deepfakes and keeping digital ev
 ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square)
 ![C++](https://img.shields.io/badge/C%2FC%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 
-## Experience
+## 🏆 XP earned
 - **Freelance Software Tester**: tested an AI agent
 - **Intern, Protalk Solutions** (May to Jul 2025): analysed customer feedback and managed CRM records
 - **Peer Tutor, Daksh Tutorials** (Mar 2023 to Mar 2025): one-on-one and group teaching
 
-## Connect
+## 🤝 Join my party
 [LinkedIn](https://linkedin.com/in/daksh-walia) · [Email](mailto:wdaksh6@gmail.com)
