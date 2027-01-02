@@ -11,15 +11,15 @@
 | 🟢 **Status** | Open to data analyst and data science internships |
 
 ## 🚀 Boss level project
-
-### [SatyaNET](https://github.com/DakshWalia17/SatyaNet)
-An AI forensics platform for checking suspected deepfakes and keeping digital evidence tamper-evident.
-- Analyses images, audio and video, and records SHA-256 hashes
-- Stores evidence on IPFS through Pinata
-- Web dashboard, Chrome extension and Telegram bot on a FastAPI backend
-
+ 
+### [E-commerce Sales Dashboard](https://github.com/DakshWalia17/Ecommerce-sales-dashboard)
+An interactive dashboard analysing sales and profit on synthetic e-commerce data. [Live demo](https://ecommerce-sales-dashboard1727.streamlit.app/)
+- Analyses 1,500 orders across 10 cities, with year, region and category filters
+- Found that Electronics brings 81% of sales but only 32% of profit
+- Built with Python, Pandas, Plotly and Streamlit
+ 
 ## 🎒 Inventory
-
+ 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
